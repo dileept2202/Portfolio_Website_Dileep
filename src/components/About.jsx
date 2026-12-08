@@ -35,40 +35,42 @@ export default function About() {
             Hello! I'm <strong>Dileep T</strong>, a B.Tech graduate in{" "}
             <strong>Artificial Intelligence &amp; Data Science</strong> from
             Kongu Engineering College, Erode. I am passionate about data
-            analytics and using data-driven insights to solve real-world
-            business problems.
+            analytics, business intelligence, and leveraging data-driven
+            insights to solve real-world business problems.
           </p>
 
           <p>
-            Currently, I am working as a{" "}
-            <strong>Data Analyst – Data Quality & Validation (Healthcare Billing) at Viyugaa Technologies</strong>,
-            where I work with healthcare billing data, validate claim forms,
-            resolve data discrepancies, and maintain high accuracy while
-            meeting productivity targets.
+            I previously worked as a{" "}
+            <strong>Medical Billing – Data Analyst at Viyugaa Technologies</strong>,
+            where I worked with healthcare billing records, performed data
+            validation and quality checks, identified and resolved
+            discrepancies, and maintained data accuracy while meeting
+            productivity and quality standards.
           </p>
 
           <p>
-            Previously, I worked as a{" "}
+            Previously, I also worked as a{" "}
             <strong>Business Analyst Intern – Team Lead at UptoSkills</strong>,
-            where I led a team of 20 members and worked on data analysis,
-            business research, Power BI dashboards, Excel reports, Python,
-            and SQL to support data-driven decision-making.
+            where I led a team of 20 members and gained hands-on experience
+            in data analysis, business research, dashboard development,
+            and reporting using Python, SQL, Power BI, and Excel.
           </p>
 
           <p>
-            My interests include{" "}
+            My technical interests include{" "}
             <strong>
               Data Analytics, Business Intelligence, Machine Learning,
-              and Data Visualization
-            </strong>
-            . I enjoy turning raw data into meaningful insights and building
-            practical solutions that connect technology with business needs.
+              SQL, Python, and Data Visualization
+            </strong>.
+            I enjoy transforming raw data into meaningful insights and
+            developing practical solutions that support better
+            business decision-making.
           </p>
 
           <p>
-            Beyond academics and work, my experience as an{" "}
-            <strong>NCC Cadet</strong>, along with being awarded{" "}
-            <strong>Best in Training</strong> and appointed as{" "}
+            Beyond academics and professional experience, my journey as an{" "}
+            <strong>NCC Cadet</strong>, along with receiving the{" "}
+            <strong>Best in Training</strong> award and being appointed as{" "}
             <strong>Camp Senior</strong>, has strengthened my leadership,
             discipline, teamwork, communication, and problem-solving skills.
           </p>
