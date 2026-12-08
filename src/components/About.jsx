@@ -82,19 +82,27 @@ export default function About() {
 
         <div className="about-stats">
 
-          <div className="stat-card">
-            <div className="stat-number">7.95</div>
-            <div className="stat-label">CGPA – B.Tech AI&amp;DS</div>
-          </div>
+  <div className="stat-card">
+    <div className="stat-number">7.95</div>
+    <div className="stat-label">Graduation CGPA</div>
+  </div>
 
-          
+  <div className="stat-card">
+    <div className="stat-number">93.16%</div>
+    <div className="stat-label">HSC Score</div>
+  </div>
 
-          <div className="stat-card">
-            <div className="stat-number">93.16%</div>
-            <div className="stat-label">HSC Score</div>
-          </div>
+  <div className="stat-card">
+    <div className="stat-number">02</div>
+    <div className="stat-label">Organizations Worked With</div>
+  </div>
 
-        </div>
+  <div className="stat-card">
+    <div className="stat-number">03</div>
+    <div className="stat-label">Technical Projects</div>
+  </div>
+
+</div>
 
       </div>
     </section>
