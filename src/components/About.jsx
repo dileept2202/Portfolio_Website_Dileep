@@ -87,15 +87,7 @@ export default function About() {
             <div className="stat-label">CGPA – B.Tech AI&amp;DS</div>
           </div>
 
-          <div className="stat-card">
-            <div className="stat-number">20</div>
-            <div className="stat-label">Team Members Led</div>
-          </div>
-
-          <div className="stat-card">
-            <div className="stat-number">98%+</div>
-            <div className="stat-label">Billing Accuracy</div>
-          </div>
+          
 
           <div className="stat-card">
             <div className="stat-number">93.16%</div>
