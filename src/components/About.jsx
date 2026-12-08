@@ -34,45 +34,44 @@ export default function About() {
           <p>
             Hello! I'm <strong>Dileep T</strong>, a B.Tech graduate in{" "}
             <strong>Artificial Intelligence &amp; Data Science</strong> from
-            Kongu Engineering College, Erode. I am passionate about data
-            analytics, business intelligence, and leveraging data-driven
-            insights to solve real-world business problems.
+            Kongu Engineering College, Erode. I have a strong interest in
+            data analytics and applying technology to solve real-world
+            business challenges through data-driven insights.
           </p>
 
           <p>
-            I previously worked as a{" "}
+            My professional experience includes working as a{" "}
             <strong>Medical Billing – Data Analyst at Viyugaa Technologies</strong>,
-            where I worked with healthcare billing records, performed data
-            validation and quality checks, identified and resolved
-            discrepancies, and maintained data accuracy while meeting
-            productivity and quality standards.
+            where I handled healthcare billing records, performed data
+            validation and quality checks, identified discrepancies, and
+            ensured data accuracy while meeting operational standards.
           </p>
 
           <p>
-            Previously, I also worked as a{" "}
+            I also served as a{" "}
             <strong>Business Analyst Intern – Team Lead at UptoSkills</strong>,
-            where I led a team of 20 members and gained hands-on experience
-            in data analysis, business research, dashboard development,
-            and reporting using Python, SQL, Power BI, and Excel.
+            leading a team of 20 members while working on data analysis,
+            business research, dashboard development, and reporting using
+            Python, SQL, Power BI, and Excel.
           </p>
 
           <p>
-            My technical interests include{" "}
+            My technical interests span{" "}
             <strong>
               Data Analytics, Business Intelligence, Machine Learning,
-              SQL, Python, and Data Visualization
+              and Data Visualization
             </strong>.
-            I enjoy transforming raw data into meaningful insights and
-            developing practical solutions that support better
-            business decision-making.
+            I enjoy transforming complex datasets into meaningful insights
+            and developing practical solutions that support informed
+            business decisions.
           </p>
 
           <p>
-            Beyond academics and professional experience, my journey as an{" "}
-            <strong>NCC Cadet</strong>, along with receiving the{" "}
-            <strong>Best in Training</strong> award and being appointed as{" "}
-            <strong>Camp Senior</strong>, has strengthened my leadership,
-            discipline, teamwork, communication, and problem-solving skills.
+            Beyond my academic and professional journey, my involvement
+            as an <strong>NCC Cadet</strong>, recognition with the{" "}
+            <strong>Best in Training</strong> award, and appointment as{" "}
+            <strong>Camp Senior</strong> have helped me develop strong
+            leadership, discipline, teamwork, and problem-solving skills.
           </p>
 
         </div>
