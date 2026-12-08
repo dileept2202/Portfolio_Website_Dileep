@@ -37,7 +37,7 @@ export default function Experience() {
             <div className="exp-header">
               <div>
                 <div className="exp-role">
-                  Data Analyst – Data Quality & Validation (Healthcare Billing) 
+                  Medical Billing – Data Analyst
                 </div>
 
                 <div className="exp-company">
@@ -46,21 +46,30 @@ export default function Experience() {
               </div>
 
               <div className="exp-date">
-                June 2026 – Present
+                June 2026 – November 2026
               </div>
             </div>
 
             <ul className="exp-list">
               <li>
-                Perform systematic data validation and quality audits on high-volume healthcare billing records, cross-referencing multiple data fields against source documentation to ensure accuracy and consistency.
+                Processed and maintained healthcare-related data,
+                including patient information, insurance details,
+                and medical records using the company's internal software.
               </li>
 
               <li>
-                Identify, track, and resolve data discrepancies at the field and record level using a structured validation platform, implementing corrections to maintain data integrity across large datasets. 
+                Entered and updated patient and billing-related
+                information while ensuring data accuracy and completeness.
               </li>
 
               <li>
-                Maintain 98%+ data accuracy while auditing and processing 1,500+ records daily, consistently exceeding quality and productivity benchmarks in a high-throughput environment. 
+                Verified data against source records and identified
+                missing, incorrect, or duplicate information.
+              </li>
+
+              <li>
+                Maintained data quality and consistency by reviewing
+                records and identifying discrepancies.
               </li>
             </ul>
           </div>
@@ -89,27 +98,28 @@ export default function Experience() {
 
             <ul className="exp-list">
               <li>
-                Led and mentored a team of 20 members, overseeing task
-                allocation, progress tracking, and project execution to
-                ensure timely delivery of objectives.
+                Led and mentored a team of 20 members, managing
+                task allocation, progress tracking, and project
+                execution to ensure timely completion of objectives.
               </li>
 
               <li>
-                Conducted SWOT analysis and business research to evaluate
-                organizational performance, identify opportunities, and
-                support strategic decision-making.
+                Conducted SWOT analysis and business research to
+                evaluate organizational performance, identify
+                opportunities, and support business decision-making.
               </li>
 
               <li>
-                Designed and delivered analytical reports and interactive
-                dashboards using Power BI and Excel, providing actionable
-                insights to stakeholders.
+                Developed analytical reports and interactive
+                dashboards using Power BI and Excel to present
+                insights and support data-driven decisions.
               </li>
 
               <li>
-                Performed data cleaning, transformation, and exploratory
-                data analysis (EDA) using Python and SQL to uncover trends
-                and support business recommendations.
+                Performed data cleaning, transformation, and
+                exploratory data analysis (EDA) using Python
+                and SQL to identify trends and generate
+                meaningful business insights.
               </li>
             </ul>
           </div>
@@ -119,4 +129,3 @@ export default function Experience() {
     </section>
   );
 }
-
