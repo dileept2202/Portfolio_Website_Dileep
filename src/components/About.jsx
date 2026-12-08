@@ -39,21 +39,25 @@ export default function About() {
             business challenges through data-driven insights.
           </p>
 
+          
           <p>
-            My professional experience includes working as a{" "}
+            I worked as a{" "}
             <strong>Medical Billing – Data Analyst at Viyugaa Technologies</strong>,
             where I handled healthcare billing records, performed data
             validation and quality checks, identified discrepancies, and
             ensured data accuracy while meeting operational standards.
           </p>
 
+
+          
           <p>
-            I also served as a{" "}
+            I worked as a{" "}
             <strong>Business Analyst Intern – Team Lead at UptoSkills</strong>,
-            leading a team of 20 members while working on data analysis,
-            business research, dashboard development, and reporting using
-            Python, SQL, Power BI, and Excel.
+            where I led a team of 20 members and gained hands-on experience
+            in data analysis, business research, dashboard development, and
+            reporting using Python, SQL, Power BI, and Excel.
           </p>
+
 
           <p>
             My technical interests span{" "}
